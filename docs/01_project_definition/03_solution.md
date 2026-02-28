@@ -36,3 +36,28 @@ The system continues operating without collapse.
 
 ---
 
+AMMIT's solution bundles five core innovations that together provide robust, real-time protection and recovery for multi-agent LLM pipelines:
+
+1. The Immune System Metaphor — Applied to AI Agents
+
+2. Real-Time LLM Behavioral Monitoring
+
+3. Stateful Self-Healing — Kill, Wipe, Respawn
+
+4. Zero-Trust as Architecture
+
+5. Human-in-the-Loop for Threat Triage
+
+## System Flow (summary)
+
+PHASE 1 — 4-Layer Threat Gateway:
+- L1 Static Analysis (metadata, macros, signatures)
+- L2 Semantic Scanner (DeBERTa fine-tuned to detect prompt-injection patterns)
+- L3 Sandbox Extraction (strip formatting in isolated container)
+- L4 Routing Decision (aggregate scores → safe / suspicious / drop)
+
+PHASE 2 — Immune System & AMMIT Protocol:
+- Worker Agent: reads filtered text and performs stepwise reasoning (visible to Sentinel).
+- Sentinel Agent: watches the Worker's reasoning only, scores threat (0–100%), and flags anomalies.
+- On high threat: Orchestrator executes FREEZE → DEVOUR → RESPAWN → LOG to isolate and recover.
+
