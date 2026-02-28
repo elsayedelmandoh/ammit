@@ -2,6 +2,31 @@
 
 ## github
 
+### 01. [Rebuff.ai](https://github.com/protectai/rebuff): the LLM vulnerability scanner
+Rebuff is designed to protect AI applications from prompt injection (PI) attacks through a multi-layered defense.
+
+### 02. [garak](https://github.com/NVIDIA/garak): garak, LLM vulnerability scanner
+Generative AI Red-teaming & Assessment Kit
+
+garak checks if an LLM can be made to fail in a way we don't want. garak probes for hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Framework, garak does somewhat similar things to them, but for LLMs.
+
+garak focuses on ways of making an LLM or dialog system fail. It combines static, dynamic, and adaptive probes to explore this.
+
+### 03. [guardrails](https://github.com/guardrails-ai/guardrails): Adding guardrails to large language models.
+Guardrails is a Python framework that helps build reliable AI applications by performing two key functions:
+
+Guardrails runs Input/Output Guards in your application that detect, quantify and mitigate the presence of specific types of risks. To look at the full suite of risks, check out Guardrails Hub.   
+Guardrails help you generate structured data from LLMs.
+
+### 04. [LangChain](https://github.com/langchain-ai/langgraph): Build resilient language agents as graphs.
+LangGraph is a low-level orchestration framework for building, managing, and deploying long-running, stateful agents.
+
+### 05. [promptbench](https://github.com/microsoft/promptbench): A unified evaluation framework for large language models
+PromptBench: A Unified Library for Evaluating and Understanding Large Language Models.
+
+
+### 06. [jailbreakbench](https://github.com/JailbreakBench/jailbreakbench): 
+Jailbreakbench is an open-source robustness benchmark for jailbreaking large language models (LLMs). The goal of this benchmark is to comprehensively track progress toward (1) generating successful jailbreaks and (2) defending against these jailbreaks. To this end, we provide the JBB-Behaviors dataset, which comprises a list of 200 distinct benign and misuse behaviors---both original and sourced from prior work (in particular, Trojan Detection Challenge/HarmBench and AdvBench)---which were curated with reference to OpenAI's usage policies. We also provide the official JailbreakBench leaderboard, which tracks the performance of attacks and defenses on the JBB-Behaviors dataset, and a repository of submitted jailbreak strings, which we hope will provide a stable way for researchers to compare the performance of future algorithms.
 
 
 ## papers
