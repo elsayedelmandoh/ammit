@@ -87,6 +87,16 @@ The Sentinel computes a threat score for observed anomalies. Responses are tiere
 
 LangGraph's stateful graph architecture enables freezing and replacing individual nodes while the rest of the graph keeps running — a capability standard LLM frameworks do not provide out of the box.
 
+## CAMEL: role-playing & inception prompting (technical note)
+
+AMMIT draws on CAMEL's role-playing framework and inception prompting to enable scalable, autonomous collaboration among agents. Agents receive role-specific inception prompts that encode task goals, constraints, and expected behaviors (for example, `worker` for extraction and `reviewer` for validation). This reduces the need for continuous human steering, encourages structured multi-agent coordination, and provides a clear separation of concerns: worker agents perform stepwise reasoning and output generation while reviewer/sentinel agents validate reasoning traces and surface anomalies before outputs are accepted.
+
+- How this maps to AMMIT: assign `Worker` and `Reviewer/Sentinel` roles; seed agents with inception prompts; log agent interactions to the LangGraph state for audit and post-incident analysis.
+
+- Benefits: more autonomous pipelines, improved fault isolation, and richer conversational data for later evaluation and fine-tuning.
+
+- Risks mitigated: reduces human-in-the-loop overhead and provides a structured way to detect and contain misaligned or malicious agent behaviors.
+
 - 3. Why LangGraph is the right choice for this project
 
 LangGraph fits the architecture of this project especially well because of the following features:

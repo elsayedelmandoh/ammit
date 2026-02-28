@@ -33,10 +33,10 @@ Jailbreakbench is an open-source robustness benchmark for jailbreaking large lan
 
 ### paper 01: CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society
 
-البحث ده بيقدم deep dive في تقنية الـ Role-playing المستقلة بين الـ Agents. الفكرة الأساسية هي حل مشكلة الـ "Prompt Engineering" اليدوية؛ فبدلاً من توجيه النموذج خطوة بخطوة، يقترح إطار عمل CAMEL إنشاء بيئة محاكاة يتواصل فيها اثنان من الـ Agents لحل المهام بشكل ذاتي. الورقة بتشرح إزاي تقنية الـ "Inception Prompting" بتوجه الـ Agents إنها تلتزم بأدوارها وتتجنب الـ Infinite Loops أو الـ Hallucinations.
+CAMEL (Communicative Agents for "Mind" Exploration) presents a role-playing framework and the technique of "inception prompting" to enable scalable, autonomous cooperation among multiple agents. Instead of relying on step-by-step human prompt engineering, CAMEL initializes agents with role-specific prompts (e.g., `developer`, `reviewer`) and lets them communicate and coordinate to solve tasks. Inception prompting seeds the agents with high-level goals and constraints so they remain aligned with human intent while operating independently.
 
-بالنسبة للمشروع:
-البحث ده يعتبر الـ cornerstone لتصميم الـ Multi-Agent System (MAS) المخصص لتحليل البيانات العسكرية والاستخباراتية. التطبيق المباشر هنا هو الفصل التام بين الأدوار؛ حيث يتم تخصيص The Worker Agent (The Target) لقراءة المستندات واستخراج المعلومات الاستخباراتية، بينما يتم تخصيص The Sentinel Agent (AMMIT) حصرياً لعمل Monitoring للـ reasoning والـ outputs الخاصة بالوكيل الأول في الـ real-time، وهو لا يقرأ المستند الأصلي أبداً. هذا الانفصال الاستراتيجي يمنع الـ lateral movement للعدوى ويدعم فكرة الـ Zero-Trust Agent Immune System.
+Relevance to AMMIT:
+- CAMEL's role-playing and inception prompting offer a practical pattern for assigning complementary responsibilities across AMMIT agents. For example, Worker agents perform stepwise extraction and reasoning while Reviewer/Sentinel agents validate outputs and surface anomalies. This separation reduces human steering, encourages emergent collaborative behavior, and helps contain failure modes in multi-agent pipelines.
 
 
 ### paper 02: AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation
