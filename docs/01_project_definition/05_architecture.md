@@ -1,4 +1,4 @@
-## 5. Architecture
+## # Project Definition - Architecture (how ammit works?)
 
 AMMIT follows a **Zero Trust Architecture**:
 
