@@ -15,6 +15,7 @@ dist/
 .idea/
 
 # data and logs
+data/
 *.log
 
 

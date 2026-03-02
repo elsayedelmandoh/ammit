@@ -29,6 +29,11 @@ PromptBench: A Unified Library for Evaluating and Understanding Large Language M
 Jailbreakbench is an open-source robustness benchmark for jailbreaking large language models (LLMs). The goal of this benchmark is to comprehensively track progress toward (1) generating successful jailbreaks and (2) defending against these jailbreaks. To this end, we provide the JBB-Behaviors dataset, which comprises a list of 200 distinct benign and misuse behaviors---both original and sourced from prior work (in particular, Trojan Detection Challenge/HarmBench and AdvBench)---which were curated with reference to OpenAI's usage policies. We also provide the official JailbreakBench leaderboard, which tracks the performance of attacks and defenses on the JBB-Behaviors dataset, and a repository of submitted jailbreak strings, which we hope will provide a stable way for researchers to compare the performance of future algorithms.
 
 
+### 07. [OenSandbox](https://github.com/alibaba/OpenSandbox)
+OpenSandbox is a general-purpose sandbox platform for AI applications, offering multi-language SDKs, unified sandbox APIs, and Docker/Kubernetes runtimes for scenarios like Coding Agents, GUI Agents, Agent Evaluation, AI Code Execution, and RL Training. [tweet](https://x.com/hasantoxr/status/2028464776805011729?s=20)
+
+
+
 ## papers
 
 ### paper 01: CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society
@@ -92,4 +97,5 @@ Relevance to AMMIT:
 
 بالنسبة للمشروع:
 هذا البحث يمثل الـ core vulnerability definition للمشروع. النظام مبني على فرضية أن جميع الـ incoming intelligence (زي radio intercepts أو enemy documents) هي potentially weaponized. نظراً لخطورة الهجوم الذي قد يدفع عميلاً لعمل hallucinate dangerous tactical advice، تم تصميم المشروع ليعمل عبر Localized, offline models via Ollama، وتجنب استخدام internet-dependent APIs أو heavy deployment infrastructure.
+
 
