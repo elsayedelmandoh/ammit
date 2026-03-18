@@ -3,8 +3,12 @@
 ## Domain Expertises & Tools 
 ### Language Models
 - Worker Agent → Llama 3 
-- Sentinel Agent → Mistral 
-
+- Sentinel Agent → Mistral
+   
+### Adversarial Defense Components
+- GPT-2 or another lightweight causal LM for perplexity scoring
+- FLAN-T5 / T5 / local LLM for prompt paraphrasing
+  
 ### Orchestration
 - 
 - 
