@@ -9,7 +9,12 @@
 2. AI-based injection detection
 3. Hidden content sanitization
 4. Risk classification
-
+5. Perplexity scoring
+6. Prompt paraphrasing
+   
+- If perplexity exceeds a predefined threshold, the input is marked as suspicious and routed to sandbox analysis.
+- If the input passes the perplexity check, it is paraphrased before reaching the Worker Agent.
+  
 ### Phase 2: Execution
 - Worker agent processes task
 - Sentinel monitors behavior in real time
