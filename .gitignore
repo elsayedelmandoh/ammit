@@ -18,8 +18,8 @@ dist/
 data/
 *.log
 
+# docs
+docs/prev-docs/
+docs/skills/
 
 # tools
-.github/
-.vscode/
-.specify/

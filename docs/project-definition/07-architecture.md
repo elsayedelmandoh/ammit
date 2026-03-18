@@ -43,8 +43,8 @@ raw text in an isolated environment to neutralize hidden visual or formatted tri
 ### 4. Layer 4 - Routing Decision:
 - Safe: Routed to the Worker Agent.
 - High Risk: Dropped immediately; alerts Command.
-- Suspicious: Routed to an air-gapped "Interrogation Sandbox Agent" for safe detonation and
-analysis.
+- Suspicious: Routed to an air-gapped "Interrogation Sandbox Agent" for safe detonation and analysis.
+
 ### 5. Layer 5 - Perplexity Filter
 Measures the linguistic abnormality of extracted text to detect adversarial suffixes, gibberish payloads, or suspicious prompt structures before they reach the Worker Agent.
 
@@ -69,8 +69,7 @@ If the Sentinel detects an infection:
 - Respawn: A fresh, clean Worker Agent is instantiated to resume normal operations.
 
 ### 4. Human-in-the-Loop (HITL): 
-In gray areas (ambiguous behavior), the Sentinel pauses the node and alerts a human operator: "Agent 2 acting erratically (78% Threat). Execute AMMIT
-Protocol (Y/N)?"
+In gray areas (ambiguous behavior), the Sentinel pauses the node and alerts a human operator: "Agent 2 acting erratically (78% Threat). Execute AMMIT Protocol (Y/N)?"
 
 ### What the Sentinel monitors (examples)
 - Unexpected tool or API calls that appear mid-task

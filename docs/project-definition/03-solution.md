@@ -1,4 +1,5 @@
 # Project Definition - Solution
+
 AMMIT consists of three integrated layers:
 
 ### 3.1 Guardrails (Prevention Layer)
@@ -11,6 +12,8 @@ Used to reduce attack surface:
 - Risk classification (Safe / Sandbox / Drop)
 ### 3.1.1 Adversarial Preprocessing Defenses
 
+### 3.1.1 Adversarial Preprocessing Defenses
+
 To strengthen the prevention layer, AMMIT adds lightweight adversarial preprocessing defenses before the Worker Agent executes any task.
 
 These defenses include:
@@ -19,6 +22,7 @@ These defenses include:
 - **Prompt Paraphrasing**: rewrites incoming text into a semantically equivalent but safer representation to disrupt hidden injection patterns.
 
 This sublayer reduces the probability that prompt injection or jailbreak payloads reach the Worker Agent, lowering the burden on the Sentinel and improving overall system resilience.
+
 ### 3.2 Sentinel Agent (Detection Layer)
 
 A dedicated AI agent that:

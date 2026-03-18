@@ -1,4 +1,5 @@
 # Project Definition - Goal
+
 Design a system that:
 
 - Assumes compromise is possible
@@ -15,4 +16,6 @@ AMMIT's goal is to design, implement, and validate a reactive, zero-trust immune
 Single-sentence contribution:
 
 "AMMIT introduces the first reactive immune architecture for multi-agent LLM systems — a dedicated Sentinel agent monitors live agent reasoning in real-time and triggers autonomous kill-and-respawn recovery upon detecting adversarial compromise."
+
+
 
