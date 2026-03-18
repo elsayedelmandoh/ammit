@@ -8,6 +8,8 @@ AMMIT follows a **Zero Trust Architecture**:
 ### Core Components
 - User
 - Guardrail Gateway
+- Perplexity Filter
+- Prompt Paraphraser
 - Orchestrator
 - Worker Agent
 - Sentinel Agent
@@ -43,7 +45,11 @@ raw text in an isolated environment to neutralize hidden visual or formatted tri
 - High Risk: Dropped immediately; alerts Command.
 - Suspicious: Routed to an air-gapped "Interrogation Sandbox Agent" for safe detonation and
 analysis.
+### 5. Layer 5 - Perplexity Filter
+Measures the linguistic abnormality of extracted text to detect adversarial suffixes, gibberish payloads, or suspicious prompt structures before they reach the Worker Agent.
 
+### 6. Layer 6 - Prompt Paraphraser
+Rewrites extracted text into a semantically equivalent but safer representation to disrupt hidden prompt injection patterns before execution.
 
 ## Phase 2: The Immune System & Multi-Agent Graph (AMMIT Protocol)
 Even if a "Zero-Day" prompt injection bypasses the Gateway, the system protects itself using a dynamic LangGraph architecture.
