@@ -9,7 +9,16 @@ Used to reduce attack surface:
 - Macro and script analysis
 - Hidden content removal
 - Risk classification (Safe / Sandbox / Drop)
+### 3.1.1 Adversarial Preprocessing Defenses
 
+To strengthen the prevention layer, AMMIT adds lightweight adversarial preprocessing defenses before the Worker Agent executes any task.
+
+These defenses include:
+
+- **Perplexity Filtering**: detects linguistically abnormal prompts, adversarial suffixes, or gibberish-like payloads before execution.
+- **Prompt Paraphrasing**: rewrites incoming text into a semantically equivalent but safer representation to disrupt hidden injection patterns.
+
+This sublayer reduces the probability that prompt injection or jailbreak payloads reach the Worker Agent, lowering the burden on the Sentinel and improving overall system resilience.
 ### 3.2 Sentinel Agent (Detection Layer)
 
 A dedicated AI agent that:
