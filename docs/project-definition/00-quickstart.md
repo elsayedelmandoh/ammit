@@ -1,18 +1,35 @@
-# Project Definition - quickstart
+# Project Definition — Quickstart
 
-AMMIT (named after the Ancient Egyptian mythological beast that devours the corrupted hearts of the dead) is an advanced, localized Multi-Agent System (MAS) designed for military and intelligence data analysis.
+**AMMIT** (named after the Ancient Egyptian mythological beast that devours the corrupted hearts of the dead) is a self-healing multi-agent intelligence system with active threat immunity.
 
-The core innovation is its "Zero-Trust Agent Immune System." Unlike traditional AI systems where an LLM blindly processes inputs, AMMIT assumes all incoming intelligence (radio intercepts, enemy documents) is potentially weaponized. If an AI Agent (Worker) is compromised by a sophisticated Adversarial Attack or Prompt Injection, the "AMMIT Protocol" acts as an immune system isolating, freezing, and destroying the corrupted agent before it can poison the network.
+> "AMMIT introduces the first reactive immune architecture for multi-agent LLM systems — where a dedicated Sentinel agent monitors live agent reasoning in real-time and triggers autonomous kill-and-respawn recovery upon detecting adversarial compromise."
 
-AMMIT introduces the first reactive immune architecture for multi-agent LLM systems — where a dedicated Sentinel agent monitors live agent reasoning in real-time and triggers autonomous kill-and-respawn recovery upon detecting adversarial compromise.
+> See `02-goal.md` for the full goal statement and contribution.
 
-Core innovations (summary):
+---
 
-- Reactive Immune Response: detect, kill, and respawn infected agents mid-execution (not just pre-filtering).
-- LLM-watching-LLM Sentinel: behavioral monitoring of an agent's reasoning stream without seeing the source document.
-- Zero-Trust MAS: distrust baked into graph topology; isolated memories and strict routing.
+## Core Innovations (Summary)
 
-Tech stack (high-level): LangGraph orchestration, Ollama (local LLMs), DeBERTa for semantic scanning, PyMuPDF/pdfplumber for ingestion, and a Streamlit command dashboard.
+1. Reactive Immune Response — detect, kill, and self-heal in a live running graph
+2. LLM Watching LLM — Sentinel monitors Worker reasoning mid-execution, not post-hoc
+3. Zero-Trust MAS Design — distrust is structural, baked into graph topology
+4. Stateful Self-Healing — kill, wipe, respawn without pipeline downtime
+5. Human-in-the-Loop Threat Triage — operator authorizes kill commands against live agents
 
-```
+---
 
+## This Folder
+
+| File | Contents |
+|------|----------|
+| `01-problem.md` | Problem statement, prompt injection, existing guardrail limitations |
+| `02-goal.md` | Design goals and single-sentence contribution |
+| `03-solution.md` | High-level 3-layer solution overview and 5 innovations |
+| `04-dataset.md` | Datasets used for training and evaluation |
+| `05-constraints.md` | System constraints (offline, zero-trust, military domain) |
+| `06-stack.md` | Full tech stack |
+| `07-architecture.md` | Complete system architecture (canonical reference) |
+| `08-workflow.md` | Operational workflow and UI demo scenarios |
+| `09-structure.md` | Code directory structure |
+
+> See `06-stack.md` for the full tech stack detail.
