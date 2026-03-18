@@ -1,55 +1,45 @@
-# Project Definition - The Stack
+# Project Definition — Tech Stack
 
-## Domain Expertises & Tools 
-### Language Models
-- Worker Agent → Llama 3 
-- Sentinel Agent → Mistral
-   
-### Adversarial Defense Components
-- GPT-2 or another lightweight causal LM for perplexity scoring
-- FLAN-T5 / T5 / local LLM for prompt paraphrasing
-  
-### Orchestration
-- 
-- 
+## Language Models
 
-### Backend & Infrastructure
-- Python (FastAPI)
-- Redis (state & checkpoints)
-- PostgreSQL (incident logs)
-- Docker (agent isolation)
+| Role | Model | Engine |
+|------|-------|--------|
+| Worker Agent | Llama 3 | Ollama (local) |
+| Sentinel Agent | Mistral | Ollama (local) |
 
-### Monitoring
-- Real-time dashboard (React)
-- Risk scoring engine
-- Human-in-the-loop control panel
+## Adversarial Defense Models
 
----
+| Purpose | Model |
+|---------|-------|
+| Perplexity scoring (L5) | GPT-2 (lightweight causal LM) |
+| Prompt paraphrasing (L6) | FLAN-T5 / local LLM |
+| Semantic injection detection (L2) | DeBERTa (HuggingFace, fine-tuned) |
 
-- Framework: LangGraph (Crucial for state-machine logic, allowing us to freeze, kill, and restart specific agent nodes).
+## Orchestration
 
-- LLM Engine: Localized, offline models via Ollama (e.g., Llama 3 for reasoning, Mistral for the Sentinel).
+**LangGraph** — stateful graph framework for building long-running, stateful multi-agent systems.
 
-- Security Models: HuggingFace transformers (DeBERTa) for semantic threat detection.
+Three core concepts:
+- **State** — a central data structure representing shared memory, passed and updated by agents over time
+- **Nodes** — discrete actions or functions (LLM calls, agent behaviors, tool executions)
+- **Edges** — control workflow routing; support conditional routing and cycles/loops not available in linear pipelines
 
-- Frontend/Simulation: Streamlit for the interactive Command Dashboard and visual graph simulation
+## Backend & Infrastructure
 
+| Component | Technology |
+|-----------|-----------|
+| API layer | Python / FastAPI |
+| State & checkpoints | Redis |
+| Incident logs | PostgreSQL |
+| Agent isolation | Docker |
 
-Tech stack (high-level):
-- LangGraph — state-machine orchestration (freeze/kill/restart agent nodes)
-- Ollama (Llama 3 / Mistral) — offline/local LLM engines for Worker and Sentinel
-- DeBERTa (HuggingFace) — semantic injection detection (fine-tuned on adversarial datasets)
-- PyMuPDF / pdfplumber — document ingestion and formatting strip
-- Streamlit — interactive Command Dashboard and visual graph demo
+## Document Ingestion
 
-1. What is LangGraph? (Overview)
+- PyMuPDF
+- pdfplumber
 
-LangGraph is an advanced framework built on LangChain, designed specifically for creating stateful AI applications that support complex workflows and multi-agent systems. The framework models the system workflow as a graph to make control, routing, and state management simpler and more explicit.
+## Frontend
 
-2. Core Concepts
+- **Streamlit** — interactive Command Dashboard and visual graph demo
 
-LangGraph relies on three core concepts that suit complex system design:
-
-- State: a central data structure representing shared memory. It is passed and updated by agents over time.
-- Nodes: represent discrete actions or functions (e.g., LLM calls, agent behaviors, or external tools).
-- Edges: control workflow routing and determine the next Node based on conditions (conditional routing). Edges also allow cycles/loops, a capability not available in traditional linear pipelines.
+> See `07-architecture.md` for why LangGraph was chosen and how CAMEL inception prompting is applied.
