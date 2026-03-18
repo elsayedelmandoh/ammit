@@ -23,3 +23,4 @@ The deployment of Generative AI in tactical environments faces a critical vulner
 - The Impact: A single compromised agent can corrupt the entire intelligence database, execute unauthorized API calls, or hallucinate dangerous tactical advice.
 
 - The Need: We need a system that not only filters inputs but actively monitors the thoughts and outputs of its own AI agents in real-time, functioning as an internal immune system
+- Recent research shows that adversarial prompt suffixes can bypass standard safety filters and force aligned LLMs to produce unsafe or unauthorized outputs. These attacks are not always caught by static filtering alone, which creates a need for lightweight preprocessing defenses before execution, in addition to runtime behavioral monitoring.
