@@ -6,6 +6,10 @@ User
   ↓
 Guardrail Gateway
   ↓
+Perplexity Filter
+  ↓
+Prompt Paraphraser
+  ↓
 Orchestrator
   ↓
 Worker Agent  ← monitored by → Sentinel Agent
