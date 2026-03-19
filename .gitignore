@@ -21,7 +21,11 @@ data/
 # docs
 docs/prev-docs/
 docs/skills/
-# docs/superpowers/
+docs/superpowers/
 
 # tools
-# CLAUDE.md
+CLAUDE.md
+.claude
+.specify
+.github
+.vscode

@@ -6,7 +6,6 @@
 The military/intelligence-domain injection corpus created for this project is the first of its kind. Future work includes:
 - Expanding the corpus with more attack styles (privilege escalation, data exfiltration patterns, multi-turn injection)
 - Working with domain experts to validate realism of attack scenarios
-- Potential public release to enable community benchmarking of domain-specific injection defenses
 
 ## 2. Sentinel Fine-Tuning on Behavioral Data
 The current Sentinel (Mistral via Ollama) uses zero-shot behavioral monitoring. Future work:
